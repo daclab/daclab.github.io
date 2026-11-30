@@ -2,6 +2,14 @@
 // Keep the newest entries at the beginning of this array.
 window.labNews = [
   {
+    date: 'Nov 23, 2026',
+    machineDate: '2026-11-23',
+    status: 'Paper accepted',
+    venue: 'DATE 2027',
+    firstAuthor: 'Nafis',
+    paperTitle: 'TimeFence: Runtime Temporal Integrity Enforcement and Recovery in UAV Systems'
+  },
+  {
     date: 'Oct 13, 2026',
     machineDate: '2026-10-13',
     text: 'Congratulations, Nafis and Mahfuz, on winning the Hardware Track of the ACM/IEEE SEC 2026 Student Innovation Challenge!',

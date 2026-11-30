@@ -2,6 +2,13 @@
 // Keep only information that has been verified by the lab.
 window.labAcceptances = [
   {
+    date: 'Nov 23, 2026',
+    machineDate: '2026-11-23',
+    venue: 'DATE 2027',
+    title: 'TimeFence: Runtime Temporal Integrity Enforcement and Recovery in UAV Systems',
+    authors: 'Md. Nafis Tahmid Akhand; Abdur Rahman; Kewei Sha; Abdullah Al Arafat; Md Rubel Ahmed'
+  },
+  {
     date: 'Aug 14, 2026',
     machineDate: '2026-08-14',
     venue: 'SEC 2026',
