@@ -2,6 +2,11 @@
 // Keep the newest entries at the beginning of this array.
 window.labNews = [
   {
+    date: 'Dec 7, 2026',
+    machineDate: '2026-12-07',
+    text: 'Congratulations to Prof. Ahmed on receiving Graduate Student Supplements (GRASS) funding for 2027!'
+  },
+  {
     date: 'Nov 23, 2026',
     machineDate: '2026-11-23',
     status: 'Paper accepted',
